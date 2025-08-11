@@ -4,92 +4,43 @@
       "name": "Mexico",
       "capital": "Mexico City",
       "food": "tacos al pastor",
-      "custom": "¡Buen provecho! before eating",
+      "custom": "Say '¡Buen provecho!' before eating",
       "flag": "mexico.svg"
     },
     {
       "name": "Guatemala",
       "capital": "Guatemala City",
       "food": "pepian",
-      "custom": "Handshakes; family is central",
+      "custom": "Family is central in greetings",
       "flag": "guatemala.svg"
-    },
-    {
-      "name": "Costa Rica",
-      "capital": "San José",
-      "food": "gallo pinto",
-      "custom": "Pura vida as greeting",
-      "flag": "costa_rica.svg"
-    },
-    {
-      "name": "Panama",
-      "capital": "Panama City",
-      "food": "sancocho",
-      "custom": "Tipping common in restaurants",
-      "flag": "panama.svg"
     },
     {
       "name": "Colombia",
       "capital": "Bogotá",
       "food": "arepa",
-      "custom": "Kiss on the cheek to greet",
-      "flag": "colombia.svg"
-    },
-    {
-      "name": "Ecuador",
-      "capital": "Quito",
-      "food": "ceviche",
-      "custom": "Altitude etiquette: move slowly",
+      "custom": "A cheek kiss is a common greeting",
       "flag": "colombia.svg"
     },
     {
       "name": "Peru",
       "capital": "Lima",
       "food": "lomo saltado",
-      "custom": "Coca tea for altitude in Andes",
+      "custom": "Coca tea helps in the Andes",
       "flag": "peru.svg"
     },
     {
       "name": "Chile",
       "capital": "Santiago",
       "food": "empanadas",
-      "custom": "Late dinners common",
+      "custom": "Late dinners are common",
       "flag": "chile.svg"
-    },
-    {
-      "name": "Argentina",
-      "capital": "Buenos Aires",
-      "food": "asado",
-      "custom": "Mate is shared socially",
-      "flag": "argentina.svg"
     },
     {
       "name": "Brazil",
       "capital": "Brasília",
       "food": "feijoada",
-      "custom": "Carnaval culture",
+      "custom": "Carnaval celebrations",
       "flag": "brazil.svg"
-    },
-    {
-      "name": "Uruguay",
-      "capital": "Montevideo",
-      "food": "chivito",
-      "custom": "Mate everywhere",
-      "flag": "uruguay.svg"
-    },
-    {
-      "name": "Cuba",
-      "capital": "Havana",
-      "food": "ropa vieja",
-      "custom": "Live music and dance",
-      "flag": "cuba.svg"
-    },
-    {
-      "name": "Dominican Republic",
-      "capital": "Santo Domingo",
-      "food": "mangú",
-      "custom": "Merengue and baseball",
-      "flag": "dominican_republic.svg"
     }
   ],
   "vocab": [
